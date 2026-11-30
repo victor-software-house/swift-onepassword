@@ -61,11 +61,11 @@ jobs:
       # mise installs the task's Go as the task runs.
       - name: Install mise
         timeout-minutes: 5
-        uses: victor-software-house/actions/mise@e9cf7ef0da4f4a9a7a6f978f5dd54be0d0d539bc # main, 2026-11-26
+        uses: victor-software-house/actions/mise@1c7fb4ca1e0acfffa1af42cf289e7ccb74588bff # main, 2026-11-26
         with:
           mirror-url: ${{ secrets.RELEASE_MIRROR_URL }}
           mirror-key: ${{ secrets.RELEASE_MIRROR_CI_KEY }}
-          version: 2026.11.12
+          version: 2026.11.15
           install: "false"
           cache_save: >-
             ${{ github.ref == format('refs/heads/{0}', github.event.repository.default_branch) }}
@@ -116,11 +116,11 @@ jobs:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - name: Install mise
         timeout-minutes: 5
-        uses: victor-software-house/actions/mise@e9cf7ef0da4f4a9a7a6f978f5dd54be0d0d539bc # main, 2026-11-26
+        uses: victor-software-house/actions/mise@1c7fb4ca1e0acfffa1af42cf289e7ccb74588bff # main, 2026-11-26
         with:
           mirror-url: ${{ secrets.RELEASE_MIRROR_URL }}
           mirror-key: ${{ secrets.RELEASE_MIRROR_CI_KEY }}
-          version: 2026.11.12
+          version: 2026.11.15
           install: "false"
           # The zip becomes a release asset, so no cache entry may reach it.
           cache: "false"
