@@ -8,7 +8,7 @@ let package = Package(
     platforms: [.macOS(.v26)],
     dependencies: [
         .package(path: ".."),
-        .package(url: "https://github.com/ordo-one/benchmark.git", exact: "1.38.2"),
+        .package(url: "https://github.com/ordo-one/benchmark.git", exact: "1.40.0"),
     ],
     targets: [
         .executableTarget(
