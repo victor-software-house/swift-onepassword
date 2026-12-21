@@ -72,7 +72,7 @@ includes = [
 [tools]
 # The Go toolchain of bench:go and of the xcframework:test override below.
 # The xcframework:* file tasks declare their own go and gh.
-go = "1.27.4"
+go = "1.27.5"
 
 [tasks.build]
 description = "Build the Swift package"
